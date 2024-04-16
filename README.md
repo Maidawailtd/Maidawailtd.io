@@ -1,7 +1,7 @@
-- 👋 Hi,  @Maidawailtd is an application development 
+- 👋 Hi,  @shafiu is an application development 
 - 👀 I’m interested in application and software development 
-- 🌱 I’m currently learning maidawa Global Link 
-- 💞️ I’m looking to collaborate developersin the world 
+- 🌱 I’m currently working maidawa Global Link 
+- 💞️ I’m looking to collaborate with developersin the world 
 - 📫 How to reach me shafiulucky@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
